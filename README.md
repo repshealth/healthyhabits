@@ -61,6 +61,10 @@ Interactive parts, all plain JavaScript:
   `data-start` attribute on `#cd`.
 - Animated counters, scroll progress bar, header that shrinks on scroll.
 - FAQ accordion on the January page, built on native `details` elements.
+- Free guide popup on the main site, a native `<dialog>` so Escape, the focus
+  trap and returning focus to the button all come from the browser. Anything
+  with a `data-guide` attribute opens it: the header button, the mobile menu
+  and the guide section's call to action.
 - Application survey on the January page. It validates in the browser, stores
   the answers in `sessionStorage` so the thank you page can greet by name, then
   sends the visitor to `thank-you.html`. There is a marked spot in the script
@@ -70,6 +74,10 @@ Interactive parts, all plain JavaScript:
 `prefers-reduced-motion` is respected throughout.
 
 ## Outstanding
+
+**The free guide popup has no backend.** It asks for first name and email,
+validates both and shows a confirmation, but sends nothing. There is a marked
+line in `index.html` where the call to your list provider goes.
 
 **The survey has no backend.** Answers are not sent anywhere yet. Point the
 marked line in `january/index.html` at your form endpoint, or replace the whole
