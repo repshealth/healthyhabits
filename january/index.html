@@ -69,7 +69,7 @@
 <header class="hdr" id="hdr">
   <div class="hdr-in">
     <img src="../img/logo.png" alt="Healthy Habits">
-    <a class="btn" href="#join">Save my spot</a>
+    <a class="btn" href="#join">Apply now</a>
   </div>
 </header>
 
@@ -111,8 +111,8 @@
     <div class="chip">Six week challenge &middot; <b>January 2027</b></div>
     <h1>This January, stop <em>starting over</em>.</h1>
     <p class="lede">A six week reset for women over 50. Strength training at home with dumbbells, real food you actually enjoy, and Rose checking in with you every week. Six weeks from now you will not be back where you started.</p>
-    <a class="btn" href="#join">Save my spot</a>
-    <p class="pricenote">[PRICE] &middot; Included free for Healthy Habits members</p>
+    <a class="btn" href="#join">Apply now</a>
+    <p class="pricenote">Takes two minutes. It finishes with a free call with Rose.</p>
 
     <p class="cdlabel">The group starts in</p>
     <div class="cd" id="cd" data-start="2027-01-11T09:00:00">
@@ -411,46 +411,108 @@
   .join .eyebrow{color:var(--honey)}
   .join .eyebrow:after{background:linear-gradient(90deg,rgba(239,217,174,.5),transparent)}
   .join .lede{color:rgba(244,239,230,.74)}
-  .card{max-width:580px;margin:44px auto 0;background:rgba(244,239,230,.055);
-    border:1px solid rgba(239,217,174,.26);border-radius:28px;padding:44px 40px 40px}
-  .card .ttl{font-family:"Lora",Georgia,serif;font-size:27px;color:var(--cream);font-weight:600;margin-bottom:6px}
-  .card .sub{font-size:15.5px;color:rgba(244,239,230,.6);margin:0 0 28px}
-  .price{display:flex;align-items:baseline;justify-content:center;gap:14px;margin:0 0 6px}
-  .price .was{font-size:20px;color:rgba(244,239,230,.45);text-decoration:line-through}
-  .price .now{font-family:"Lora",Georgia,serif;font-size:58px;color:var(--honey);line-height:1;font-weight:600}
-  .save{font-size:15.5px;color:var(--honey);font-weight:700;margin:0 0 26px}
-  .card .btn{display:block;width:100%;background:var(--honey);color:#2A2113;
-    box-shadow:0 14px 32px -14px rgba(239,217,174,.6)}
-  .card .btn:hover{color:#2A2113}
-  .mem{font-size:16px;color:rgba(244,239,230,.78);margin:26px 0 0;line-height:1.6;
-    padding-top:24px;border-top:1px solid rgba(244,239,230,.14)}
-  .mem strong{color:var(--honey)}
+  .appcard{max-width:620px;margin:44px auto 0;background:#fff;border-radius:28px;
+    padding:40px 38px 34px;box-shadow:0 26px 60px -28px rgba(0,0,0,.55);text-align:left}
+  .appcard .ttl{font-family:"Lora",Georgia,serif;font-size:26px;color:var(--brick);
+    font-weight:600;margin-bottom:6px;text-align:center}
+  .appcard .sub{font-size:15.5px;color:var(--soft);margin:0 0 26px;text-align:center;line-height:1.55}
+  .fld{margin-bottom:18px}
+  .fld label{display:block;font-size:12.5px;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--sage);margin-bottom:7px}
+  .fld .opt{text-transform:none;letter-spacing:0;font-weight:400;color:#9A9287;font-size:12px}
+  .fld input,.fld select,.fld textarea{width:100%;font:400 16.5px/1.5 "Nunito Sans",sans-serif;
+    color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:13px;
+    padding:14px 16px;outline:0;transition:border-color .2s ease,box-shadow .2s ease}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--sage);
+    box-shadow:0 0 0 3px rgba(126,138,108,.18)}
+  .fld textarea{min-height:92px;resize:vertical}
+  .fld.err input,.fld.err select{border-color:var(--brick);box-shadow:0 0 0 3px rgba(168,56,44,.14)}
+  .errmsg{display:none;font-size:13.5px;color:var(--brick);font-weight:600;margin:6px 0 0}
+  .fld.err .errmsg{display:block}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  .appcard .btn{display:block;width:100%;margin-top:8px}
+  .appnote{font-size:13.5px;color:#7A7268;margin:16px 0 0;text-align:center;line-height:1.55}
   .assure{display:flex;gap:10px 26px;justify-content:center;flex-wrap:wrap;margin:30px 0 0;padding:0;list-style:none}
   .assure li{font-size:14px;color:rgba(244,239,230,.6);display:flex;align-items:center;gap:8px}
   .assure svg{width:15px;height:15px;fill:none;stroke:var(--honey);stroke-width:3;
     stroke-linecap:round;stroke-linejoin:round}
-  @media (max-width:860px){.join{padding:60px 0 66px}.card{padding:32px 24px 30px}.price .now{font-size:46px}}
+  @media (max-width:860px){.join{padding:60px 0 66px}.appcard{padding:30px 22px 26px}.two{grid-template-columns:1fr}}
 </style>
 <section class="join" id="join">
   <div class="row rv ctr">
-    <p class="eyebrow">06 / Join the January reset</p>
+    <p class="eyebrow">06 / Apply for the January reset</p>
     <h2>Six weeks. One group. Starts Monday 11th January.</h2>
-    <p class="lede">Spots are limited, because Rose coaches every woman in the group personally and she will not take more than she can look after.</p>
+    <p class="lede">Spots are limited, because Rose coaches every woman in the group personally and she will not take more than she can look after. Answer a few questions and book a free call with her to see if it is a fit.</p>
 
-    <div class="card">
-      <div class="ttl">The January Reset</div>
-      <p class="sub">Six weeks, starting Monday 11th January 2027</p>
-      <div class="price">
-        <span class="was">[WAS]</span>
-        <span class="now">[PRICE]</span>
+    <form class="appcard" id="appform" novalidate>
+      <div class="ttl">Apply for a spot</div>
+      <p class="sub">A few questions so Rose knows where you are starting from. Then you pick a time for a free call with her.</p>
+
+      <div class="two">
+        <div class="fld">
+          <label for="a-name">First name</label>
+          <input id="a-name" name="firstName" type="text" autocomplete="given-name" required>
+          <p class="errmsg">Please add your first name</p>
+        </div>
+        <div class="fld">
+          <label for="a-phone">Phone <span class="opt">(optional)</span></label>
+          <input id="a-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
       </div>
-      <p class="save">[Early bird, you save X. Closes DATE.]</p>
-      <a class="btn" href="[SIGN-UP-LINK]">Save my spot</a>
-      <p class="mem"><strong>Already a Healthy Habits member?</strong> The reset is included in your membership at no extra cost. Sign up with the same link and Rose will sort the rest.</p>
-    </div>
+
+      <div class="fld">
+        <label for="a-email">Email</label>
+        <input id="a-email" name="email" type="email" autocomplete="email" required>
+        <p class="errmsg">Please add an email Rose can reach you on</p>
+      </div>
+
+      <div class="fld">
+        <label for="a-goal">What are you hoping to change?</label>
+        <select id="a-goal" name="goal" required>
+          <option value="">Choose one</option>
+          <option>Lose the last 10 to 20 lbs</option>
+          <option>Lose 20 to 40 lbs</option>
+          <option>Lose more than 40 lbs</option>
+          <option>Get stronger and more toned, weight is secondary</option>
+          <option>Not sure yet, I just want to feel like myself again</option>
+        </select>
+        <p class="errmsg">Please choose one</p>
+      </div>
+
+      <div class="fld">
+        <label for="a-history">How have the last couple of years gone?</label>
+        <select id="a-history" name="history" required>
+          <option value="">Choose one</option>
+          <option>Training consistently, but the results have stalled</option>
+          <option>On and off, I start and then it slips</option>
+          <option>Not training much at all right now</option>
+          <option>Never really trained with weights before</option>
+        </select>
+        <p class="errmsg">Please choose one</p>
+      </div>
+
+      <div class="fld">
+        <label for="a-when">How soon do you want to start?</label>
+        <select id="a-when" name="startWhen" required>
+          <option value="">Choose one</option>
+          <option>January, I am ready now</option>
+          <option>Soon, but I have questions first</option>
+          <option>Just having a look for now</option>
+        </select>
+        <p class="errmsg">Please choose one</p>
+      </div>
+
+      <div class="fld">
+        <label for="a-notes">Anything Rose should work around? <span class="opt">(optional)</span></label>
+        <textarea id="a-notes" name="notes" placeholder="Injuries, replaced joints, health conditions, or anything else worth knowing."></textarea>
+      </div>
+
+      <button class="btn" type="submit">Continue to book my call</button>
+      <p class="appnote">Next you will choose a time for your free Feel Good Strategy Session with Rose. No payment at this stage.</p>
+    </form>
 
     <ul class="assure">
-      <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg>No gym needed</li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg>Free call, no obligation</li>
       <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg>Works around injuries</li>
       <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg>Coached by Rose herself</li>
     </ul>
@@ -504,8 +566,8 @@
         <div class="ans"><p>You get a plan for week seven, which is the part most challenges skip. Rose would rather you kept the result than handed it back in March. Plenty of women carry on with her afterwards, but there is no obligation and you will not be chased.</p></div>
       </details>
       <details>
-        <summary>What if I sign up and then life gets in the way?</summary>
-        <div class="ans"><p>Talk to Rose. She is a person, not a billing system, and she would far rather move you to a later group than have you pay for six weeks you cannot be present for. [Add your refund or deferral terms here.]</p></div>
+        <summary>What actually happens after I apply?</summary>
+        <div class="ans"><p>You pick a time for a free call with Rose, usually about half an hour. She will go through where you are now, what you have already tried, and whether the reset is the right thing for you. If it is, she will explain how it works and what it costs. If it is not, she will tell you that too and point you somewhere better suited. Nothing is paid before that conversation.</p></div>
       </details>
     </div>
   </div>
@@ -564,7 +626,7 @@
     <p class="hand">one last thing</p>
     <h2>You have put the work in before. Let's make this one count.</h2>
     <p class="lede">Six weeks from now it will either be the middle of February and nothing will have changed, or it will be the middle of February and you will feel like yourself again. That is genuinely the whole decision.</p>
-    <a class="btn" href="[SIGN-UP-LINK]">Save my spot</a>
+    <a class="btn" href="#join">Apply now</a>
     <p class="pricenote">Starts Monday 11th January &middot; Spots are limited</p>
   </div>
 </section>
@@ -619,6 +681,71 @@
     rng.addEventListener('input', apply);
     apply();
   });
+
+  // application form
+  // No backend here. Wire the submit to your form endpoint (GHL, Zapier, etc)
+  // where marked, then keep the redirect to thank-you.html.
+  (function(){
+    var form = document.getElementById('appform');
+    if(!form) return;
+    var required = ['a-name','a-email','a-goal','a-history','a-when'];
+
+    function validate(id){
+      var el = document.getElementById(id), fld = el.closest('.fld'), ok;
+      if(id === 'a-email'){
+        ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+      } else {
+        ok = el.value.trim() !== '';
+      }
+      fld.classList.toggle('err', !ok);
+      return ok;
+    }
+
+    required.forEach(function(id){
+      var el = document.getElementById(id);
+      el.addEventListener('blur', function(){ if(el.value.trim() !== '') validate(id); });
+      el.addEventListener('input', function(){ el.closest('.fld').classList.remove('err'); });
+      el.addEventListener('change', function(){ el.closest('.fld').classList.remove('err'); });
+    });
+
+    form.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var firstBad = null;
+      required.forEach(function(id){ if(!validate(id) && !firstBad) firstBad = id; });
+      if(firstBad){
+        var el = document.getElementById(firstBad);
+        el.scrollIntoView({block:'center', behavior: reduce ? 'auto' : 'smooth'});
+        el.focus({preventScroll:true});
+        return;
+      }
+
+      // >>> send the answers to your form endpoint here <<<
+      var data = Object.fromEntries(new FormData(form).entries());
+      try { sessionStorage.setItem('hhJanApplication', JSON.stringify(data)); } catch(e){}
+
+      var btn = form.querySelector('button[type=submit]');
+      btn.disabled = true;
+      btn.textContent = 'One moment...';
+      window.location.href = 'thank-you.html';
+
+      // Safety net: if that navigation is blocked for any reason, do not leave
+      // the visitor stuck on a dead button. Give them the booking link here.
+      setTimeout(function(){
+        if(document.body.contains(form)){
+          btn.disabled = false;
+          btn.textContent = 'Choose my call time';
+          form.querySelector('.appnote').innerHTML =
+            'Thank you. Book your free Feel Good Strategy Session at ' +
+            '<a href="https://calendly.com/amazing180/free-feel-good-strategy-session" ' +
+            'target="_blank" rel="noopener">calendly.com/amazing180</a>';
+          btn.onclick = function(e){
+            e.preventDefault();
+            window.open('https://calendly.com/amazing180/free-feel-good-strategy-session','_blank','noopener');
+          };
+        }
+      }, 1500);
+    });
+  })();
 
   // countdown to the start date (change data-start on #cd to move it)
   (function(){

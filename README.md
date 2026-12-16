@@ -6,10 +6,17 @@ dependencies. Open `index.html` in a browser and it runs.
 ## Structure
 
 ```
-index.html          Main site
-january/index.html  The January Reset, six week challenge landing page
-img/                Shared images, used by both pages
+index.html             Main site
+january/index.html     The January Reset, six week challenge landing page
+january/thank-you.html Books the free call on Calendly
+img/                   Shared images, used by every page
 ```
+
+The January page is an application flow, not a checkout. The visitor answers a
+short survey, then lands on the thank you page and books a free Feel Good
+Strategy Session with Rose on Calendly:
+
+`https://calendly.com/amazing180/free-feel-good-strategy-session`
 
 The January page references the shared folder as `../img/`. If you ever move
 that page somewhere else, fix those paths or give it its own copy of `img/`.
@@ -54,15 +61,24 @@ Interactive parts, all plain JavaScript:
   `data-start` attribute on `#cd`.
 - Animated counters, scroll progress bar, header that shrinks on scroll.
 - FAQ accordion on the January page, built on native `details` elements.
+- Application survey on the January page. It validates in the browser, stores
+  the answers in `sessionStorage` so the thank you page can greet by name, then
+  sends the visitor to `thank-you.html`. There is a marked spot in the script
+  where a real form endpoint goes, and a fallback that surfaces the Calendly
+  link in place if that redirect is ever blocked.
 
 `prefers-reduced-motion` is respected throughout.
 
 ## Outstanding
 
-**January page.** Price, the struck through was price, the early bird saving
-line and its closing date, the sign up link in two places, and the refund or
-deferral terms in the last FAQ answer. All are marked with square brackets,
-so `grep -n "\[" january/index.html` finds them.
+**The survey has no backend.** Answers are not sent anywhere yet. Point the
+marked line in `january/index.html` at your form endpoint, or replace the whole
+form with a GHL form embed and set its redirect to `thank-you.html`.
+
+**Calendly is a link, not an embed.** The thank you page links out to Calendly
+because an artifact preview cannot iframe another site. Hosted anywhere else
+you can swap in Calendly's inline widget, which keeps people on the page. The
+exact snippet is commented into `january/thank-you.html` above the button.
 
 **Start date.** The January page assumes Monday 11 January 2027. It appears in
 the announcement bar, the join section, the final call to action and the
